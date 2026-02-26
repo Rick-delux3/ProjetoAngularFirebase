@@ -11,18 +11,35 @@ import { Router } from '@angular/router';
   styleUrls: ['home.page.scss'],
 })
 export class HomePage {
+  lista_compras: any = [
+    {
+      nome: "fígado",
+      preco: 26.0,
+      marca: "friboi",
+      promocao: true
 
-  pokemon:any = {
-    nome: null,
-    poder: null
-  };
+    },
 
-  constructor( 
-    public crudService: CrudService
-  ){ }
+    {
+      nome: "Chocolate branco",
+      preco: 2.5,
+      marca: "Laka",
+      promocao: false
 
-  enviar() {
-    this.crudService.insert(this.pokemon, 'pokemons');
-  }
+    },
+    {
+      nome: "Cerial",
+      preco: 11.50,
+      marca: "Sucrilhos",
+      promocao: true
 
+    },
+    {
+      nome: "Arroz",
+      preco: 8.5,
+      marca: "Carioca",
+      promocao: false
+
+    },
+  ];
 }
