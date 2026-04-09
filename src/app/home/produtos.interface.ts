@@ -8,3 +8,11 @@ export interface Iproduto{
 export interface Icategoria {
     nome: string;
 }
+
+export interface Icliente{
+    nome: string;
+    cpf: string;
+    coddeacesso: number;
+    compras: Iproduto[];
+    pagamento: 'crédito' | 'débito' | 'pix'; 
+}
