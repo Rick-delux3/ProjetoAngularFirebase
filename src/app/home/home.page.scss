@@ -1,0 +1,122 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+
+ion-content {
+    --background: white;
+}
+
+.register-page{
+    height: 100%;
+    padding: 0;
+}
+
+.register-row{
+    min-height: 100vh;
+}
+
+.img-col,
+.form-col {
+  padding: 0;
+}
+
+.img-side {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.img-side img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+
+.form-side{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 50px;
+    background-color: white;
+}
+.form-side h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: black;
+}
+
+.form-fields {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto 30px auto;
+}
+
+.custom-item{
+    margin-bottom: 18px;
+    --highlight-color-focused: transparent;
+    --border-color: transparent;
+    --padding-start: 0;
+    font-size: 18px;
+    border-bottom: 1px solid #5b5b5b;
+    color: black;
+}
+
+.register-btn {
+  width: 100%;
+  max-width: 170px;
+  margin: 10px auto 25px auto;
+  --background: #2f8d8f;
+  --border-radius: 12px;
+  font-size: 16px;
+  text-transform: none;
+}
+.social-title {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: black;
+}
+
+.social-btn {
+  width: 100%;
+  max-width: 170px;
+  margin: 0 auto 12px auto;
+  --border-radius: 12px;
+  text-transform: none;
+  font-size: 16px;
+}
+
+.facebook {
+  --background: #2358a5;
+}
+
+.twitter {
+  --background: #1d9bf0;
+}
+
+.google {
+  --background: #b52b27;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .image-side {
+    height: 300px;
+  }
+
+  .form-side {
+    min-height: auto;
+    padding: 40px 24px;
+  }
+
+  .form-side h1 {
+    font-size: 2.2rem;
+  }
+}
+

@@ -1,6 +1,64 @@
 <ion-content [fullscreen]="true">
+    <ion-grid class="register-page">
+        <ion-row class="register-row">
+            <ion-col size="12" size-md="6" class="img-col">
+                <div class="img-side"><img src="https://images.pexels.com/photos/29032722/pexels-photo-29032722.jpeg" alt="imagem"></div>
+            </ion-col>
+            <ion-col size="12" size-md="6" class="form-col">
+                <div class="form-side">
+                    <h1>Criar conta</h1>
+                    
 
-    <ion-button color="secondary">Teste</ion-button>
+                    <div class="form-fields">
+                        
+                            <ion-input
+                            label="Nome" labelPlacement="floating"
+                            class="custom-item"
+                            >
+                            </ion-input>
+
+                        
+                            <ion-input
+                            label="Email" labelPlacement="floating" type="email"
+                            class="custom-item"
+                            >
+                            </ion-input>
+                        
+                            <ion-input
+                            label="Senha"  type="password" class="custom-item"
+                            >
+                            </ion-input>
+                        
+                            <ion-input
+                            label="Confirmar senha"  type="password" class="custom-item"
+                            >
+                            </ion-input>
+                        
+                    </div>
+                     
+                    <ion-button expand="block" class="register-btn">
+                        Criar Conta
+                    </ion-button>
+
+                    <p class="social-title">Login com</p>
+
+                    <ion-button expand="block" class="social-btn facebook">
+                        facebook
+                    </ion-button>
+
+                    <ion-button expand="block" class="social-btn twitter">
+                        twitter
+                    </ion-button>
+
+                    <ion-button expand="block" class="social-btn google">
+                        google
+                    </ion-button>
+                </div>
+
+            </ion-col>
+        </ion-row>
+    </ion-grid>
+    
     
     
 </ion-content>
